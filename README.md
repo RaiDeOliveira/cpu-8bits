@@ -4,4 +4,4 @@ Para essa atividade ponderada, implementei apenas a ALU (Unidade de Lógica Arit
 
 ## [Para assistir o vídeo de demostração clique aqui!](https://youtu.be/7rw1d48ecPg)
 
-![](https://64.media.tumblr.com/4d117d16c825efe24f34825357927093/57ab154d0b25264a-e9/s540x810/fe639a2a0052fe8cd935556583a303af3d8df29f.gif)
+![](https://static.wikia.nocookie.net/the-summer-hikaru-died/images/e/e8/%27Hikaru%27%27s_insides_burst_out-S1E3.gif/revision/latest/scale-to-width-down/250?cb=20250911130521)
